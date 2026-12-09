@@ -35,7 +35,7 @@
 
 ### 🤝 Connect With Me  
 📧 Email: shreyatyagi0081@gmail.com  
-🔗 Portfolio (Coming Soon…)
+🔗 Portfolio: https://shreyatyagi0081.github.io/shreya-tyagi-portfolio/
 
 ---
 
