@@ -169,7 +169,7 @@ I'm always happy to connect with fellow developers, exchange ideas, learn new th
 <img src="https://img.shields.io/badge/Let's_Talk-Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
 </a>
 
-<a href="https://shreyatyagi0081.github.io/shreya-tyagi-portfolio/">
+<a href="https://portfolio-shreyatyagi0081-5264.vercel.app">
 <img src="https://img.shields.io/badge/Explore_My-Portfolio-8B5CF6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
 </a>
 
