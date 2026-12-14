@@ -100,47 +100,6 @@ A marketplace where students can buy and sell pre-owned books, calculators, lapt
 
 </td>
 </tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3>🤖 Mental Health Chatbot</h3>
-
-**Conversational Support Project**
-
-A chatbot project focused on mental health awareness and supportive conversations.
-
-**✨ What's inside?**
-
-- 💬 Interactive chatbot experience
-- 🧠 Mental health awareness
-- 🤝 Supportive conversations
-
-**🧰 Tech Stack**
-
-<img src="https://skillicons.dev/icons?i=python" alt="Mental Health Chatbot Tech Stack"/>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>🛍️ ShopEase</h3>
-
-**E-Commerce Website**
-
-An interactive online shopping website designed to make browsing and shopping smooth and enjoyable.
-
-**✨ What's inside?**
-
-- 🛍️ Product browsing interface
-- 🎨 Interactive UI components
-- 📱 Responsive web design
-
-**🧰 Tech Stack**
-
-<img src="https://skillicons.dev/icons?i=html,css,js" alt="ShopEase Tech Stack"/>
-
-</td>
-</tr>
 </table>
 
 ---
